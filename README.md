@@ -1,10 +1,8 @@
-# Türkiye Football Match Predictor
-
-A machine learning side project for predicting Turkish football match outcomes, developed as an Open Data Science (ODS) project initiative.
+## Türkiye Football Match Predictor
+A machine learning side project for predicting Turkish football match outcomes, developed as an "Optimization Methods in DS" project initiative.
 
 ## Overview
-
-The **Türkiye Football Match Predictor** repository contains data science and predictive analytics workflows designed for Turkish football match forecasting. Developed as an Open Data Science (ODS) project within a broader machine learning and artificial intelligence side-project portfolio, the repository centers on an end-to-end notebook workflow designed for execution in Google Colab or local Jupyter environments.
+The Türkiye Football Match Predictor repository contains data science and predictive analytics workflows designed for Turkish football match forecasting. Developed as an "Optimization Methods in DS" project within a broader machine learning and artificial intelligence side-project portfolio, the repository centers on an end-to-end notebook workflow created using Google Colab.
 
 ## Repository Structure
 
