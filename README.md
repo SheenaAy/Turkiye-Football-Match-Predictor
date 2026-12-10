@@ -1,6 +1,6 @@
 ## Türkiye Football Match Predictor
 A machine learning side project for predicting Turkish football match outcomes, developed as an "Optimization Methods in DS" project initiative.
-Project by: Shaheen, MS AI and Intelligent Systems, Atlas University, Turkey.
+**Project by:** Shaheen, MS AI and Intelligent Systems, Atlas University, Turkey.
 
 ## Overview
 The Türkiye Football Match Predictor repository contains data science and predictive analytics workflows designed for Turkish football match forecasting. Developed as an "Optimization Methods in DS" project within a broader machine learning and artificial intelligence side-project portfolio, the repository centers on an end-to-end notebook workflow created using Google Colab.
