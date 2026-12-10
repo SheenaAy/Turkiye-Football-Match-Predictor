@@ -47,9 +47,3 @@ Run the notebook cells sequentially to perform data loading, feature engineering
 ## License
 
 This project is licensed under the **MIT License** - see the `LICENSE` file for details.
-
-## Project Metadata & Credits
-
-- **Author / Developer**: SheenaAy
-- **Repository Host**: GitHub (`SheenaAy/Turkiye-Football-Match-Predictor`)
-- **Project Category**: ML-DL-AI Side Projects
